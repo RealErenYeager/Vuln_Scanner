@@ -2,9 +2,9 @@ import socket
 import threading
 import requests
 
-# -------------------------
+
 # Port Scanner Module
-# -------------------------
+
 def scan_port(ip, port):
     try:
         sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -38,9 +38,9 @@ def run_port_scanner():
         t.join()
     print("[*] Scan complete.")
 
-# -------------------------
+
 # SQL Injection Tester
-# -------------------------
+
 def run_sql_injection_tester():
     url = input("Enter target URL (e.g., http://example.com/page?id=1): ")
 
@@ -76,9 +76,9 @@ def run_sql_injection_tester():
             print(finding)
             report.append(finding)
 
-# -------------------------
+
 # XSS Tester
-# -------------------------
+
 def run_xss_tester():
     url = input("Enter target URL (e.g., http://example.com/page?q=): ")
 
@@ -110,9 +110,9 @@ def run_xss_tester():
             print(finding)
             report.append(finding)
 
-# ------------------------
+
 # Reporting system
-# ------------------------
+
 report = []
 
 def save_report():
@@ -122,9 +122,9 @@ def save_report():
             f.write(entry + "\n")
     print("[+] Report saved to report.txt")
 
-# -------------------------
+
 # Main Menu
-# -------------------------
+
 def main():
     while True:
         print("\n=== Basic Vulnerability Scanner ===")
