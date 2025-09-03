@@ -1,0 +1,12 @@
+=== Vulnerability Scanner Report ===
+
+
+=== Port Scan Report for google.com ===
+[OPEN] Port 21
+[OPEN] Port 80
+
+=== XSS Report for http://localhost/sql_vuln/xss.php?q=hello ===
+[VULNERABLE] Payload worked: <script>alert(1)</script>
+[VULNERABLE] Payload worked: "><script>alert(1)</script>
+[VULNERABLE] Payload worked: '><img src=x onerror=alert(1)>
+[VULNERABLE] Payload worked: <svg onload=alert(1)>
